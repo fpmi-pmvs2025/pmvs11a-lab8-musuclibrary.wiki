@@ -1,1 +1,16 @@
-Welcome to the pmvs11a-lab8-musuclibrary wiki!
+# Music Library
+
+Приложение предоставляет следующие возможности:
+
+- Ручной поиск артиста
+- Сохранение треков артиста в медиатеку
+- Просмотр медиатеки
+- Возможность работы в оффлайн-режиме
+
+## Навигация
+
+- [Структура проекта](Project-Structure.md)
+- [База данных](Database-Schema.md)
+- [Функциональные требования](Functional-Requirements.md)
+- [Спецификации](Specifications.md)
+- [Презентация](Presentation.md)
